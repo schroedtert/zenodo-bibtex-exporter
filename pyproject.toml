@@ -27,6 +27,9 @@ dependencies = [
     "requests>=2.32,<3.0",
 ]
 
+[project.scripts]
+zenodo-bibtex = "zenodo_bibtex_exporter.cli:main"
+
 [project.urls]
 homepage = "https://github.com/schroedtert/zenodo-bibtex-exporter"
 repository = "https://github.com/schroedtert/zenodo-bibtex-exporter"
